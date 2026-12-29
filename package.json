@@ -1,0 +1,29 @@
+{
+  "name": "student-task-manager",
+  "version": "1.0.0",
+  "description": "\\# Student Task Manager",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+   "test": "node --test",
+  "lint": "eslint ."  
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roshnithiagarajan07-byte/student-task-manager.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/roshnithiagarajan07-byte/student-task-manager/issues"
+  },
+  "homepage": "https://github.com/roshnithiagarajan07-byte/student-task-manager#readme",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
