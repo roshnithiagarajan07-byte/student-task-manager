@@ -14,7 +14,7 @@ test("Add a new task", () => {
     const tasks = addTask([], "Complete assignment");
 
     assert.strictEqual(tasks.length, 1);
-    assert.strictEqual(tasks[0].title, "Wrong assignment");
+    assert.strictEqual(tasks[0].title, "Complete assignment");
 });
 
 test("Reject an empty task", () => {
