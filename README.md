@@ -4,7 +4,7 @@
 
 \## About
 
-A beginner-friendly project demonstrating Git workflow and branching.
+A student task manager project using Git feature branching.
 
 
 
