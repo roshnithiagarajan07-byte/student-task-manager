@@ -4,7 +4,7 @@
 
 \## About
 
-A simple web application for managing student tasks and progress.
+A student task manager web application demonstrating Git feature branching and task management.
 
 
 
